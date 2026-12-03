@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eliseu Generoso | Fabricação de Carretinhas Reboque em Sombrio/SC</title>
+<meta name="description" content="Eliseu Generoso: fabricação de carretinhas reboque abertas e fechadas. Sombrio e região, SC. Oficina na Boa Esperança. Faça seu orçamento pelo WhatsApp.">
+<meta property="og:title" content="Eliseu Generoso — Carretinhas Reboque"><meta property="og:description" content="Qualidade, resistência e praticidade. Solicite seu orçamento.">
+<meta name="theme-color" content="#080808"><meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header><div class="wrap nav"><a href="#inicio" class="logo"><svg viewBox="0 0 44 30"><path d="M2 14h30v-4H2zM4 14v6M32 14h10" stroke="#FFC400" stroke-width="3" fill="none"/><circle cx="14" cy="23" r="5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="26" cy="23" r="5" fill="none" stroke="#fff" stroke-width="3"/></svg><span>Eliseu Generoso<small>CARRETINHAS REBOQUE</small></span></a>
+<nav aria-label="Principal"><ul id="menu"><li><a href="#inicio">Início</a></li><li><a href="#carretinhas">Nossas carretinhas</a></li><li><a href="#modelos">Modelos 3D</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#sobre">Sobre a empresa</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+<a class="btn sm" href="#orcamento">Faça seu orçamento</a><button class="burger" id="bg" aria-label="Abrir menu" aria-expanded="false">☰</button></div></header>
+
+<main id="inicio"><div class="hero"><img class="bg" src="images/hero.jpg" alt="Carretinhas Eliseu Generoso: aberta amarela e fechada prateada"><div class="wrap">
+<div class="tag in">Sombrio e região — SC</div><h1 class="in">Carretinhas feitas para <em>trabalhar.</em></h1>
+<div class="sub in">Qualidade, resistência e praticidade em cada projeto.</div><p class="in">Conheça nossos modelos e solicite um orçamento para sua necessidade.</p>
+<div class="cta in"><a class="btn" href="#carretinhas">Conhecer carretinhas</a><a class="btn ghost" href="#orcamento">Solicitar orçamento</a></div></div></div><div class="stripes"></div>
+
+<section id="carretinhas"><div class="wrap"><div class="tag">Dois modelos</div><h2>Nossas carretinhas</h2><p class="lead">Dois modelos para atender você e suas necessidades.</p>
+<div class="cards">
+<article class="card rv"><div class="ph"><img loading="lazy" src="images/ab.jpg" alt="Carretinha aberta amarela com estrutura metálica preta"></div><div class="bd"><h3>Carretinha aberta amarela</h3><p>Ideal para transporte em geral. Caixa aberta com laterais amarelas, estrutura metálica preta com grades superiores e assoalho de madeira.</p><ul><li>Chassi preto</li><li>Dois eixos</li><li>Quatro rodas</li><li>Para-lamas pretos</li><li>Lanternas traseiras</li></ul><div class="row"><button class="btn sm" data-m="0">Explorar em 3D</button><a class="btn ghost sm" href="#orcamento" data-pick="Carretinha aberta amarela">Solicitar orçamento</a></div></div></article>
+<article class="card rv"><div class="ph"><img loading="lazy" src="images/fe.jpg" alt="Carretinha fechada prateada com chapas horizontais"></div><div class="bd"><h3>Carretinha fechada prateada</h3><p>Mais segurança para sua carga. Compartimento fechado com laterais metálicas prateadas em chapas horizontais, portas traseiras e interior metálico com piso amadeirado.</p><ul><li>Chassi preto</li><li>Dois eixos</li><li>Quatro rodas</li><li>Engate dianteiro</li><li>Portas traseiras</li></ul><div class="row"><button class="btn sm" data-m="1">Explorar em 3D</button><a class="btn ghost sm" href="#orcamento" data-pick="Carretinha fechada prateada">Solicitar orçamento</a></div></div></article>
+</div></div></section>
+
+<section id="modelos" class="alt"><div class="wrap"><div class="tag">Showroom virtual</div><h2>Explore em 3D</h2><p class="lead">Gire, aproxime e observe cada detalhe. Representação visual baseada nas fotografias oficiais; detalhes não visíveis nas fotos são ilustrativos.</p>
+<div class="show"><div class="tabs" role="tablist"><button class="on" data-m="0">Carretinha aberta</button><button data-m="1">Carretinha fechada</button></div>
+<div id="stage"><canvas id="c3d" aria-label="Modelo 3D da carretinha"></canvas><div id="load">CARREGANDO 3D…</div><div class="hint">Arraste para girar • role ou use dois dedos para zoom</div>
+<div id="fb"><img id="fbi" src="images/ab.jpg" alt=""><b>Não foi possível exibir o 3D neste navegador.</b><span>Veja as fotografias oficiais na galeria.</span></div></div>
+<div class="ctl"><button data-v="full" class="on">Visão completa</button><button data-v="front">Frente</button><button data-v="rear">Traseira</button><button data-v="side">Lateral</button><button data-v="top">Superior</button><span class="sp"></span><button id="door" hidden>Abrir portas</button><button id="rst">Reiniciar visualização</button></div></div></div></section>
+
+<section id="galeria"><div class="wrap"><div class="tag">Fotografias oficiais</div><h2>Galeria</h2><p class="lead">Toque para ampliar e navegue entre as fotos.</p><div class="gal" id="gal"></div></div></section>
+
+<section id="sobre" class="alt"><div class="wrap about"><div><div class="tag">Sobre a empresa</div><h2>Compromisso com qualidade e resistência.</h2><p class="lead" style="margin-bottom:0">A Eliseu Generoso trabalha com fabricação de carretinhas e reboques, oferecendo soluções para quem busca praticidade, resistência e qualidade na fabricação.</p><div class="loc">📍 Boa Esperança — Sombrio/SC</div></div>
+<div class="feat"><div><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8 12l3 3 5-6"/></svg><b>Fabricação de carretinhas</b></div><div><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18M7 4v16M17 4v16"/></svg><b>Estrutura reforçada</b></div><div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><b>Acabamento de qualidade</b></div><div><svg viewBox="0 0 24 24"><path d="M3 11l4-4 4 3 4-3 6 5-6 6-4-2-3 2-5-4z"/></svg><b>Dedicação em cada projeto</b></div></div></div></section>
+
+<section id="contato"><div class="wrap quote"><div><div class="tag">Contato</div><h2>Faça seu orçamento!</h2><p class="lead">Preencha ao lado e continue a conversa direto no WhatsApp, sem cadastro.</p><p><b style="color:var(--y)">WhatsApp</b><br><a href="https://wa.me/5548999913776" style="font:800 34px 'Barlow Condensed'">(48) 99991-3776</a></p><p style="color:var(--g)">Sombrio e região — SC<br>Oficina na Boa Esperança</p></div>
+<form id="orcamento" novalidate><label>Nome<input id="fn" autocomplete="name" placeholder="Seu nome"><span class="err"></span></label><label>Telefone<input id="ft" type="tel" autocomplete="tel" inputmode="tel" placeholder="(48) 90000-0000"><span class="err"></span></label>
+<label>Modelo desejado<select id="fm"><option value="">Selecione…</option><option>Carretinha aberta amarela</option><option>Carretinha fechada prateada</option><option>Outro projeto</option></select><span class="err"></span></label><label>Descrição do projeto<textarea id="fd" placeholder="Conte o que você precisa transportar ou o que deseja."></textarea><span class="err"></span></label><button class="btn" type="submit">Enviar orçamento</button></form></div></section></main>
+
+<footer><div class="stripes" style="margin:-44px 0 34px"></div><div class="wrap"><h3>Eliseu Generoso</h3><p><b style="color:var(--y)">FABRICAÇÃO DE CARRETINHAS REBOQUE</b></p><p>Sombrio e região — SC • Oficina na Boa Esperança</p><p>WhatsApp: <a href="https://wa.me/5548999913776">(48) 99991-3776</a></p><p style="margin-top:18px"><a class="btn sm" href="#orcamento">Solicitar orçamento</a></p><p class="copy">© <span id="yr">2026</span> Eliseu Generoso. Todos os direitos reservados.</p></div></footer>
+
+<a class="wa" href="https://wa.me/5548999913776?text=Ol%C3%A1!%20Acessei%20o%20site%20da%20Eliseu%20Generoso%20e%20gostaria%20de%20conhecer%20os%20modelos%20de%20carretinhas%20e%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.3.6 4.4 1.8 6.300L3 29l7.400-1.900c1.800 1 3.700 1.500 5.700 1.500 7 0 12.700-5.600 12.700-12.500S23 3 16 3zm0 22.900c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-4.400 1.100 1.200-4.200-.3-.4a10.300 10.300 0 0 1-1.600-5.400C5.400 9.800 10.100 5.200 16 5.200s10.600 4.600 10.600 10.300S21.800 25.900 16 25.900zm5.800-7.600c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.600 8.600 0 0 1-4.300-3.700c-.3-.6.300-.5.900-1.700.1-.2.100-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700c0 1.600 1.200 3.200 1.300 3.400s2.300 3.500 5.600 4.900c2.100.9 2.900.9 3.900.8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg></a>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="Fechar">✕</button><button class="p" aria-label="Anterior">‹</button><img id="lbi" alt=""><p id="lbc"></p><button class="n" aria-label="Próxima">›</button></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/showroom.js"></script></body></html>
